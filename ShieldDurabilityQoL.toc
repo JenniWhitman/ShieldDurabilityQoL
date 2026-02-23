@@ -1,0 +1,8 @@
+## Interface: 120001, 120000
+## Title: Shield Durability QoL
+## Notes: Warns when shield durability is below a threshold (Prot Warrior shield).
+## Author: Jenni
+## Version: 0.2.0
+## SavedVariablesPerCharacter: ShieldDurabilityQoLDB
+
+ShieldDurabilityQoL.lua
